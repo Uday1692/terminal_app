@@ -1,0 +1,48 @@
+Windows fatal exception: access violation
+
+Current thread 0x00000c28 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 144 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x00001fc0 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 144 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x00002f74 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 144 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x0000682c (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 157 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x0000178c (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 157 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x00001720 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 157 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x00006cd8 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 157 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x00004420 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 157 in <module>
+Windows fatal exception: access violation
+
+Current thread 0x000010d8 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 157 in <module>
+[PortLink] creating session window: simple=False min_session=True conn_type=ssh
+[PortLink] calling w.show()
+Windows fatal exception: access violation
+
+Current thread 0x00003d20 (most recent call first):
+  File "C:\Users\Digireach\Desktop\IEC104_Master\terminal_app\main.py", line 177 in <module>
+[PortLink] creating session window: simple=False min_session=True conn_type=ssh
+[PortLink] calling w.show()
+[PortLink] w.show() returned
+[PortLink] creating session window: simple=False min_session=False conn_type=ssh
+[PortLink] calling w.show()
+[PortLink] w.show() returned

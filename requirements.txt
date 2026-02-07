@@ -1,0 +1,6 @@
+PyQt6
+PyQt6-WebEngine
+pyserial
+paramiko
+pyte
+ansi2html
